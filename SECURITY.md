@@ -18,7 +18,7 @@ Include:
 
 In scope for private reporting:
 
-- Authentication, authorization, OIDC/OAuth, session, CSRF, MFA, token, signing-key, audit, database, deployment, admin UI, CLI, MCP, billing, license, and cloud-control-plane vulnerabilities.
+- Authentication, authorization, OIDC/OAuth, session, CSRF, MFA, token, signing-key, audit, database, deployment, admin UI, CLI, MCP, and configuration vulnerabilities.
 - Dependency vulnerabilities affecting locked dependency graphs.
 - Documentation or configuration issues that could cause operators to expose secrets or weaken required controls.
 

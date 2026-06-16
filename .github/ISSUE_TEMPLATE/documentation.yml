@@ -1,0 +1,27 @@
+name: Documentation
+description: Report missing, unclear, or incorrect documentation.
+title: "docs: "
+labels:
+  - documentation
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page or file
+      description: Link to the page or path to the file.
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: Problem
+      description: What is unclear, missing, stale, or incorrect?
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested correction
+      description: Optional wording, examples, or references that would make this better.
+    validations:
+      required: false
